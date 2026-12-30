@@ -1,5 +1,7 @@
 # Yogi
 
+Yogi is the name of [the hamster I'm living with](https://www.eikasia.me/photos/yogi-trying-to-escape/)
+
 My personal website: a dynamic photograph gallery backed by PostgreSQL and Cloudflare R2, and a build-time bilingual blog. New photographs appear after the Modal worker processes them, with no site rebuild or redeploy.
 
 ## Requirements
