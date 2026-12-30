@@ -123,14 +123,14 @@ export const en = {
   },
   footer: {
     label: "Footer",
-    message: "A small home for photographs and writing.",
+    message: "Home of my photographs and writing.",
     github: "GitHub",
     email: "Email",
     photographs: "Photographs",
     blogs: "Blogs",
     rss: "RSS",
     rights: (year: number) => `© ${year} Yangchen Ye`,
-    built: "Built quietly with Next.js.",
+    built: "Built with DeepSeek Harness — DeepSeek.",
   },
   notFound: {
     label: "404",

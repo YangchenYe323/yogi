@@ -119,14 +119,14 @@ export const zh: Dictionary = {
   },
   footer: {
     label: "页脚",
-    message: "一个安静存放照片与文字的小站。",
+    message: "我的照片与文字之家。",
     github: "GitHub",
     email: "邮件",
     photographs: "照片",
     blogs: "博客",
     rss: "订阅",
     rights: (year: number) => `© ${year} Yangchen Ye`,
-    built: "用 Next.js 安静地搭成。",
+    built: "用 DeepSeek Harness 搭成 — DeepSeek。",
   },
   notFound: {
     label: "404",
