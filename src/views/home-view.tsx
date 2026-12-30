@@ -4,8 +4,8 @@ export function HomeView() {
       <h1 className="home-heading">Hi I&apos;m Yangchen</h1>
       <div className="home-copy">
         <p className="home-lead">
-          I work on computers at The D. E. Shaw Group and my company trade stuff on them. Professionally I&apos;m most
-          focused on building, monitoring and shepherding distributed storage systems.
+          I work on computers at The D. E. Shaw Group and my company trade and research stuff on them. I&apos;m
+          currently focused on building, monitoring and shepherding distributed storage systems.
         </p>
         <p>
           When I&apos;m not working I make photographs and try to balance my time between cooking strange stews myself

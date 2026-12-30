@@ -1,6 +1,6 @@
 # Yogi
 
-Personal website by Yangchen Ye: a dynamic photograph gallery backed by PostgreSQL and Cloudflare R2, and a build-time bilingual blog. New photographs appear after the Modal worker processes them, with no site rebuild or redeploy.
+My personal website: a dynamic photograph gallery backed by PostgreSQL and Cloudflare R2, and a build-time bilingual blog. New photographs appear after the Modal worker processes them, with no site rebuild or redeploy.
 
 ## Requirements
 
@@ -11,9 +11,9 @@ Personal website by Yangchen Ye: a dynamic photograph gallery backed by PostgreS
 
 ## Quick start
 
+From a checkout of this repository:
+
 ```bash
-git clone https://github.com/YangchenYe323/yogi.git
-cd yogi
 pnpm install
 cp .env.example .env.local
 # Fill in the values described in .env.example
@@ -37,7 +37,7 @@ For browser uploads, the private R2 bucket needs CORS rules allowing `PUT`, `GET
 
 ## Photo worker
 
-The worker is a separate repository: [YangchenYe323/yogi-app](https://github.com/YangchenYe323/yogi-app). Follow its README to create the Modal secret and deploy it. Put the resulting trigger URL and the shared `MODAL_TRIGGER_SECRET` into `.env.local`.
+The worker is a separate repository: [yogi-app](https://github.com/YangchenYe323/yogi-app). Follow its README to create the Modal secret and deploy it. Put the resulting trigger URL and the shared `MODAL_TRIGGER_SECRET` into `.env.local`.
 
 ## Database
 
