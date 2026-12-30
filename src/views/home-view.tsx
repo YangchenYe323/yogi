@@ -4,7 +4,7 @@ export function HomeView() {
       <h1 className="home-heading">Hi I&apos;m Yangchen</h1>
       <div className="home-copy">
         <p className="home-lead">
-          I work on computers at The D. E. Shaw Group and my company trade and research stuff on them. I&apos;m
+          I work on computers at The D. E. Shaw Group which my company uses to trade and research stuff. I&apos;m
           currently focused on building, monitoring and shepherding distributed storage systems.
         </p>
         <p>
