@@ -16,3 +16,4 @@ public/feed.xml
 public/zh/feed.xml
 public/sitemap.xml
 public/robots.txt
+.env*
